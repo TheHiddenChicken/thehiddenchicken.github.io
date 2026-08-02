@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HiddenChicken — links</title>
+<meta name="description" content="osu! clips — Hidden, high accuracy. Skin, profile and channels.">
+<meta property="og:title" content="HiddenChicken">
+<meta property="og:description" content="osu! clips — Hidden, high accuracy.">
+<style>
+  /* Single file, no build step, no external requests - the same idiom as
+     layout-editor.html and the smash tracker. Drop it on any host. */
+  :root{
+    --bg:#0d0b10; --card:#17141c; --card-hi:#1f1b26;
+    --ink:#f4f1f6; --muted:#a49bb0; --accent:#ff66aa; --line:#2b2533;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(900px 500px at 50% -10%, #2a1a2400 0%, #0d0b10 70%),
+      radial-gradient(600px 400px at 90% 10%, #ff66aa14, transparent 60%),
+      var(--bg);
+    color:var(--ink);
+    font:16px/1.5 "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height:100svh;
+    display:flex; justify-content:center;
+    padding:40px 20px 64px;
+  }
+  .wrap{width:100%; max-width:420px}
+
+  header{text-align:center; margin-bottom:28px}
+  .avatar{
+    width:104px; height:104px; border-radius:50%;
+    margin:0 auto 14px; display:block;
+    background:linear-gradient(160deg,#2b2533,#17141c);
+    border:3px solid var(--accent);
+    box-shadow:0 0 0 6px #ff66aa1a, 0 12px 30px #0008;
+    object-fit:cover;
+  }
+  h1{font-size:1.55rem; font-weight:800; letter-spacing:-.02em; margin:0 0 4px}
+  .handle{color:var(--accent); font-weight:600; font-size:.95rem}
+  .tagline{color:var(--muted); font-size:.95rem; margin-top:8px}
+
+  .stats{
+    display:flex; gap:8px; justify-content:center; margin:18px 0 4px;
+    flex-wrap:wrap;
+  }
+  .stat{
+    background:var(--card); border:1px solid var(--line); border-radius:999px;
+    padding:5px 13px; font-size:.8rem; color:var(--muted);
+  }
+  .stat b{color:var(--ink); font-weight:700}
+
+  h2{
+    font-size:.72rem; text-transform:uppercase; letter-spacing:.13em;
+    color:var(--muted); margin:30px 0 10px; font-weight:700;
+  }
+
+  a.link{
+    display:flex; align-items:center; gap:13px;
+    background:var(--card); border:1px solid var(--line); border-radius:14px;
+    padding:15px 17px; margin-bottom:11px;
+    color:var(--ink); text-decoration:none;
+    transition:transform .12s ease, background .12s ease, border-color .12s ease;
+  }
+  a.link:hover,a.link:focus-visible{
+    background:var(--card-hi); border-color:var(--accent);
+    transform:translateY(-2px); outline:none;
+  }
+  a.link:active{transform:translateY(0)}
+  .ico{
+    flex:0 0 34px; height:34px; border-radius:9px;
+    display:grid; place-items:center;
+    background:#ffffff0d; font-size:17px; line-height:1;
+  }
+  .txt{flex:1; min-width:0}
+  .txt .t{font-weight:650; font-size:.97rem}
+  .txt .s{color:var(--muted); font-size:.79rem; margin-top:1px;
+          overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+  .chev{color:var(--muted); font-size:1.05rem; flex:0 0 auto}
+
+  footer{
+    text-align:center; color:var(--muted); font-size:.74rem;
+    margin-top:34px; line-height:1.7;
+  }
+  footer a{color:var(--muted)}
+
+  @media (prefers-reduced-motion: reduce){
+    a.link{transition:none}
+    a.link:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <!-- Swap in pfp-cropped.jpg (Videos\osu-clips\) and this becomes a photo.
+         Kept as a placeholder ring so the page ships without one. -->
+    <div class="avatar" role="img" aria-label="HiddenChicken avatar"></div>
+    <h1>HiddenChicken</h1>
+    <div class="handle">@ahiddenchicken</div>
+    <p class="tagline">osu! clips — Hidden, high accuracy.</p>
+    <div class="stats">
+      <span class="stat">Global <b>#11,860</b></span>
+      <span class="stat">Top-100 acc <b>99.19%</b></span>
+      <span class="stat"><b>Hidden</b> on 100/100</span>
+    </div>
+  </header>
+
+  <h2>Watch</h2>
+
+  <!-- TODO: YouTube channel URL. Not filled in because it is not recorded
+       anywhere and guessing a link is worse than omitting one. Paste the
+       channel URL into the href and delete this comment. -->
+
+  <a class="link" href="https://www.tiktok.com/@ahiddenchicken">
+    <span class="ico">🎵</span>
+    <span class="txt"><span class="t">TikTok</span>
+      <span class="s">@ahiddenchicken</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="link" href="https://www.instagram.com/jordynbudiman">
+    <span class="ico">📷</span>
+    <span class="txt"><span class="t">Instagram</span>
+      <span class="s">Reels — same clips</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <h2>The setup people ask about</h2>
+
+  <a class="link" href="https://osuskins.net/skin/QCPBA9y">
+    <span class="ico">🎨</span>
+    <span class="txt"><span class="t">Skin — boom 0524 edit (GN)</span>
+      <span class="s">osuskins.net · by -GN, edit of spro's boom 0524</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="link" href="https://osu.ppy.sh/users/4197983">
+    <span class="ico">⭕</span>
+    <span class="txt"><span class="t">osu! profile</span>
+      <span class="s">HiddenChicken</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="link" href="https://github.com/Wieku/danser-go">
+    <span class="ico">🎬</span>
+    <span class="txt"><span class="t">Rendered with danser-go</span>
+      <span class="s">Cursor and hit-circles differ from the skin in-game</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <footer>
+    Clips are replays rendered after the fact — nothing is captured while playing.
+  </footer>
+
+</div>
+</body>
+</html>
